@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Dark Silk · Loja</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0b0a0a}
+*{box-sizing:border-box}
+a{color:#e8e1d3;text-decoration:none}
+a:hover{color:#bb9c5c}
+button{font:inherit;cursor:pointer}
+img{display:block}
+.tile img{transition:transform .6s ease}
+.tile:hover img{transform:scale(1.03)}
+</style>
+</helmet>
+<div style="background: #0b0a0a; color: #e8e1d3; font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.55; font-weight: 300">
+
+<div style="background: #6d1b2a; color: #e8e1d3; text-align: center; padding: 10px 16px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase">Frete grátis acima de R$ 399</div>
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 18px clamp(20px, 3.4vw, 48px); border-bottom: 1px solid #2b2725">
+<nav aria-label="Principal" style="flex: 1 1 400px; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; font-weight: 400">
+<a href="Colecao.dc.html" style="padding: 12px 0">Street</a>
+<a href="Colecao.dc.html" style="padding: 12px 0">Treino</a>
+<a href="Colecao.dc.html" style="padding: 12px 0; color: #bb9c5c">Vice Royal</a>
+<a href="Colecao.dc.html" style="padding: 12px 0">Novidades</a>
+</nav>
+<a href="Main.dc.html" aria-label="Dark Silk, página inicial" style="flex: 0 0 auto; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; letter-spacing: .42em; text-transform: uppercase; padding: 8px 0 8px .42em">Dark Silk</a>
+<div style="flex: 1 1 400px; display: flex; justify-content: flex-end; gap: 4px">
+<button aria-label="Buscar" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button>
+<button aria-label="Favoritos" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.4C19 15.6 12 20 12 20z"></path></svg></button>
+<button aria-label="Minha conta" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"></path></svg></button>
+<a href="Sacola.dc.html" aria-label="Sacola" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 13H6L5 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></a>
+</div>
+</header>
+
+<main style="padding: 0 clamp(20px, 3.4vw, 48px) 96px">
+<nav aria-label="Você está em" style="display: flex; gap: 10px; padding: 20px 0; font-size: 12px; letter-spacing: .08em; color: #9b9389">
+<a href="Main.dc.html" style="color: #9b9389">Início</a><span aria-hidden="true">/</span><span style="color: #e8e1d3">Loja</span>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 64px; padding: 16px 0 36px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(36px, 4vw, 58px); letter-spacing: .1em; text-transform: uppercase; line-height: 1.02">Todas as peças</h1>
+<div style="font-size: 13px; color: #9b9389; letter-spacing: .06em">{{ contagem }}</div>
+</div>
+<p style="margin: 0; max-width: 52ch; color: #c9c2b5">As três linhas da casa num lugar só: street oversized, treino justo e a feminina Vice Royal. Tudo em tom escuro.</p>
+</div>
+
+<div role="group" aria-label="Filtrar por linha" style="display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 28px">
+<sc-for list="{{ linhas }}" as="l" hint-placeholder-count="4">
+<button onClick="{{ l.escolher }}" aria-pressed="{{ l.ativa }}" style="min-height: 44px; padding: 0 20px; background: {{ l.fundo }}; color: {{ l.texto }}; border: 1px solid {{ l.borda }}; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; font-weight: 400">{{ l.rotulo }}</button>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding: 12px 20px; background: #141212; border: 1px solid #2b2725; margin-bottom: 32px">
+<div style="display: flex; align-items: center; gap: 12px; font-size: 13px">
+<label for="ordenar" style="color: #9b9389">Ordenar por</label>
+<select id="ordenar" style="min-height: 44px; padding: 0 14px; background: #0b0a0a; color: #e8e1d3; border: 1px solid #6b655e; font: inherit; font-size: 13px">
+<option>Destaques</option>
+<option>Novidades</option>
+<option>Menor preço</option>
+<option>Maior preço</option>
+</select>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px">
+<span style="color: #9b9389; margin-right: 8px">Filtrar</span>
+<button style="min-height: 44px; padding: 0 14px; background: none; border: 0; color: #e8e1d3; font-size: 13px">Tipo de peça +</button>
+<button style="min-height: 44px; padding: 0 14px; background: none; border: 0; color: #e8e1d3; font-size: 13px">Tamanho +</button>
+<button style="min-height: 44px; padding: 0 14px; background: none; border: 0; color: #e8e1d3; font-size: 13px">Cor +</button>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(150px, 22%), 1fr)); gap: 32px 16px">
+<sc-for list="{{ produtos }}" as="p" hint-placeholder-count="8">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div class="tile" style="position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: #141212">
+<a href="Produto.dc.html" aria-label="{{ p.nome }}" style="display: block; width: 100%; height: 100%"><img src="{{ p.img }}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover"></a>
+<button onClick="{{ p.favoritar }}" aria-label="Favoritar" aria-pressed="{{ p.fav }}" style="position: absolute; right: 8px; top: 8px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: rgba(11,10,10,.55); border: 0; border-radius: 50%; color: #e8e1d3"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="{{ p.coracao }}" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.4C19 15.6 12 20 12 20z"></path></svg></button>
+</div>
+<a href="Produto.dc.html" style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: {{ p.corLinha }}; font-weight: 400">{{ p.linha }}</span>
+<span style="font-size: 15px; font-weight: 400">{{ p.nome }}</span>
+<span style="font-size: 13px; color: #9b9389">{{ p.cor }}</span>
+<span style="font-size: 14px; margin-top: 4px">{{ p.preco }}</span>
+</a>
+</div>
+</sc-for>
+</div>
+</main>
+
+<footer style="padding: 72px clamp(20px, 3.4vw, 48px) 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 40px 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; letter-spacing: .42em; text-transform: uppercase">Dark Silk</div>
+<div style="color: #9b9389; font-size: 13px; max-width: 26ch">Street, treino e Vice Royal. Roupa em tom escuro.</div>
+</div>
+<nav aria-label="Loja" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400; margin-bottom: 8px">Loja</div>
+<a href="Colecao.dc.html" style="padding: 6px 0">Street</a>
+<a href="Colecao.dc.html" style="padding: 6px 0">Treino</a>
+<a href="Colecao.dc.html" style="padding: 6px 0">Vice Royal</a>
+<a href="Colecao.dc.html" style="padding: 6px 0">Novidades</a>
+</nav>
+<nav aria-label="Ajuda" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400; margin-bottom: 8px">Ajuda</div>
+<a href="#" style="padding: 6px 0">Guia de medidas</a>
+<a href="#" style="padding: 6px 0">Entregas e prazos</a>
+<a href="#" style="padding: 6px 0">Trocas e devoluções</a>
+<a href="#" style="padding: 6px 0">Acompanhar pedido</a>
+<a href="#" style="padding: 6px 0">Fale com a gente</a>
+</nav>
+<nav aria-label="A marca" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400; margin-bottom: 8px">A marca</div>
+<a href="#" style="padding: 6px 0">Sobre a Dark Silk</a>
+<a href="#" style="padding: 6px 0">Vice Royal</a>
+<a href="#" style="padding: 6px 0">Instagram</a>
+<a href="#" style="padding: 6px 0">TikTok</a>
+</nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 56px; padding-top: 24px; border-top: 1px solid #2b2725; font-size: 12px; color: #9b9389">
+<div>© 2026 Dark Silk · CNPJ 00.000.000/0001-00 · Rua Exemplo, 100, São Paulo, SP</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="#" style="color: #9b9389">Privacidade</a><a href="#" style="color: #9b9389">Termos de uso</a><span>Pix · Cartão de crédito</span></div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5860}}'>
+class Component extends DCLogic {
+  state = { linha: 'tudo', favs: {} };
+  renderVals() {
+    const st = this.state || {};
+    const linha = st.linha || 'tudo';
+    const favs = st.favs || {};
+    const nomes = { st: 'Street', tr: 'Treino', vr: 'Vice Royal' };
+    const todos = [
+      ['ST-01', 'st', 'Camiseta Assinatura', 'Preta lavada', '2afc08ce6e3d3230bea082c4c1520090', 189],
+      ['ST-02', 'st', 'Camiseta Duas Cobras', 'Preta', 'ce54c9023bf158715cea53844c492216', 189],
+      ['ST-03', 'st', 'Camiseta Mínima', 'Cereja-preta', 'b9dd0b71046e12f7a2b3815a1864ba3f', 189],
+      ['ST-04', 'st', 'Camiseta Anel', 'Cereja-preta', '11b8e8592f18a6388cc152d10025efa1', 189],
+      ['ST-05', 'st', 'Camiseta Serpentes', 'Cinza asfalto', '07b6e8a9d64b287f97e28b446ead889a', 189],
+      ['ST-06', 'st', 'Camiseta Infinito', 'Navy tinta', '09d54edc97a50934a01d92b58e2907ac', 189],
+      ['ST-07', 'st', 'Conjunto Moletom Lavado', 'Preto lavado', 'ee4a724197cc8891c1d9293596c30e17', 479],
+      ['TR-01', 'tr', 'Camiseta Escama', 'Cereja-preta e oliva', 'ed477b772d60f63f2df1f2c4bd07a2d3', 169],
+      ['TR-02', 'tr', 'Camiseta Escama', 'Navy tinta e osso', '301e1235c51bf673c04987706451a46c', 169],
+      ['TR-03', 'tr', 'Manga Longa Compressão', 'Preta', '986f7947ee9d4282b61b45fd389225cc', 199],
+      ['TR-04', 'tr', 'Regata Escama', 'Cereja-preta', '6bc6202fcb0a3eb015a324402feba142', 149],
+      ['TR-05', 'tr', 'Camiseta Dry Fit', 'Osso', '1eaa1c4d4b858d674520ca79d829e186', 159],
+      ['TR-06', 'tr', 'Camiseta Cobras', 'Cereja-preta', '5b6b5f4b8bb460516cd8da39e761d269', 179],
+      ['TR-07', 'tr', 'Camiseta Serpente', 'Oliva', '9bc7e596b0261903068c593a0f41a5de', 179],
+      ['TR-08', 'tr', 'Camiseta Letreiro', 'Osso', '225fa8758ad24a30b3bcf21c6795a262', 159],
+      ['TR-09', 'tr', 'Camiseta Costas', 'Preta', '5cbe19170a048e8e95b9f51348207cbc', 169],
+      ['TR-10', 'tr', 'Quarter Zip Tech', 'Preto', '13fe8b73e950a862c929ab6ec81b9fc4', 249],
+      ['TR-11', 'tr', 'Agasalho Performance', 'Cereja-preta', '995e975bf48af5a6dafe37363d97e236', 459],
+      ['VR-01', 'vr', 'Conjunto Escama', 'Osso e oliva', '578518e1601dd110bd081b52aa365d84', 259],
+      ['VR-02', 'vr', 'Jaqueta Zíper e Legging', 'Preta', 'c6a63213aa698bcf4f2c3804ac57ede6', 399],
+      ['VR-03', 'vr', 'Top Alças Cruzadas e Legging', 'Osso', 'c33866f61888b02533c6a34ccf9da7be', 279],
+      ['VR-04', 'vr', 'Regata Cropped e Short', 'Cereja-preta', 'c8e02b8c407fed9bbbfb1ebc8dc39423', 229],
+      ['VR-05', 'vr', 'Top Costas em X e Legging', 'Oliva', '9cf4c3a27f1eb226b29a78bdbe364273', 279],
+      ['VR-06', 'vr', 'Moletom Cropped e Short', 'Rosé', 'ae4cea7ced06724eecfa4ca7f7f0c807', 319],
+      ['VR-07', 'vr', 'Regata Gola Alta e Short', 'Osso', '20b6e87eea7578915a39cfcec103ccdd', 229],
+      ['VR-08', 'vr', 'Camiseta Justa e Legging', 'Cereja-preta', '3a420cb56a00b713592a941ea67575e0', 269],
+      ['VR-09', 'vr', 'Jaqueta Zíper, Top e Short', 'Oliva', '5ff2223f4f831cd6fbf327302fbed7e6', 429],
+      ['VR-10', 'vr', 'Manga Longa Cropped e Legging', 'Preta', '8725643ea0917caf30e61a66244e70ac', 289],
+      ['VR-11', 'vr', 'Top e Legging Friso', 'Cereja-preta', '992e3ad495db3064e2d5240fbf4f8bc5', 279],
+      ['VR-12', 'vr', 'Camiseta Cropped Cobras', 'Cereja-preta', 'c68a5c41dea2d625da2fb50e7a14c46d', 149],
+      ['VR-13', 'vr', 'Regata Longa e Legging', 'Oliva', '695c68e974fae86da64059ad342e9ca8', 269],
+      ['VR-14', 'vr', 'Quarter Zip Cropped e Regata Tela', 'Cereja-preta e preta', 'e3f6b4a5f02ef6d4e4423bdf26cb89d6', 299],
+      ['VR-15', 'vr', 'Crewneck e Moletom', 'Osso', '1755755e810fde603a0fa53fe96b14cd', 299],
+      ['VR-16', 'vr', 'Jaqueta Zíper', 'Rosé', 'c3aa95baa6dbbaf924a8f72cd6577149', 289]
+    ].map((r) => ({ id: r[0], l: r[1], nome: r[2], cor: r[3], img: '/_blob/' + r[4], preco: 'R$ ' + r[5] + ',00' }));
+    const conta = (id) => (id === 'tudo' ? todos.length : todos.filter((p) => p.l === id).length);
+    const chip = (id, nome) => ({
+      rotulo: nome + ' (' + conta(id) + ')',
+      ativa: linha === id,
+      fundo: linha === id ? '#e8e1d3' : 'transparent',
+      texto: linha === id ? '#0b0a0a' : '#e8e1d3',
+      borda: linha === id ? '#e8e1d3' : '#6b655e',
+      escolher: () => this.setState({ linha: id })
+    });
+    const visiveis = todos.filter((p) => linha === 'tudo' || p.l === linha);
+    return {
+      contagem: visiveis.length + ' peças',
+      linhas: [chip('tudo', 'Tudo'), chip('st', 'Street'), chip('tr', 'Treino'), chip('vr', 'Vice Royal')],
+      produtos: visiveis.map((p) => ({
+        nome: p.nome,
+        cor: p.cor,
+        preco: p.preco,
+        img: p.img,
+        linha: nomes[p.l],
+        corLinha: p.l === 'vr' ? '#bb9c5c' : '#9b9389',
+        fav: !!favs[p.id],
+        coracao: favs[p.id] ? '#e8e1d3' : 'none',
+        favoritar: () => this.setState({ favs: Object.assign({}, favs, { [p.id]: !favs[p.id] }) })
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

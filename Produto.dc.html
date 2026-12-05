@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Dark Silk · Camiseta Escama</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0b0a0a}
+*{box-sizing:border-box}
+a{color:#e8e1d3;text-decoration:none}
+a:hover{color:#bb9c5c}
+button{font:inherit;cursor:pointer}
+img{display:block}
+.tile img{transition:transform .6s ease}
+.tile:hover img{transform:scale(1.03)}
+</style>
+</helmet>
+<div style="background: #0b0a0a; color: #e8e1d3; font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; line-height: 1.55; font-weight: 300">
+
+<div style="background: #6d1b2a; color: #e8e1d3; text-align: center; padding: 10px 16px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase">Frete grátis acima de R$ 399</div>
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 18px clamp(20px, 3.4vw, 48px); border-bottom: 1px solid #2b2725">
+<nav aria-label="Principal" style="flex: 1 1 400px; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; font-weight: 400">
+<a href="Colecao.dc.html" style="padding: 12px 0">Street</a>
+<a href="Colecao.dc.html" style="padding: 12px 0">Treino</a>
+<a href="Colecao.dc.html" style="padding: 12px 0; color: #bb9c5c">Vice Royal</a>
+<a href="Colecao.dc.html" style="padding: 12px 0">Novidades</a>
+</nav>
+<a href="Main.dc.html" aria-label="Dark Silk, página inicial" style="flex: 0 0 auto; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; letter-spacing: .42em; text-transform: uppercase; padding: 8px 0 8px .42em">Dark Silk</a>
+<div style="flex: 1 1 400px; display: flex; justify-content: flex-end; gap: 4px">
+<button aria-label="Buscar" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></button>
+<button aria-label="Favoritos" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.4C19 15.6 12 20 12 20z"></path></svg></button>
+<button aria-label="Minha conta" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"></path></svg></button>
+<a href="Sacola.dc.html" aria-label="Sacola" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 13H6L5 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></a>
+</div>
+</header>
+
+<main style="padding: 0 clamp(20px, 3.4vw, 48px) 96px">
+<nav aria-label="Você está em" style="display: flex; flex-wrap: wrap; gap: 10px; padding: 20px 0; font-size: 12px; letter-spacing: .08em; color: #9b9389">
+<a href="Main.dc.html" style="color: #9b9389">Início</a><span aria-hidden="true">/</span><a href="Colecao.dc.html" style="color: #9b9389">Treino</a><span aria-hidden="true">/</span><span style="color: #e8e1d3">Camiseta Escama</span>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px clamp(32px, 4.5vw, 72px)">
+
+<div style="flex: 1.7 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(max(150px, 40%), 1fr)); gap: 12px">
+<div style="overflow: hidden; aspect-ratio: 4 / 5; background: #141212"><img src="{{ foto }}" alt="{{ fotoAlt }}" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div style="overflow: hidden; aspect-ratio: 4 / 5; background: #141212"><img src="{{ foto }}" alt="" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.9); transform-origin: {{ zoom }}"></div>
+<div style="overflow: hidden; aspect-ratio: 4 / 5; background: #141212"><img src="{{ foto }}" alt="" style="width: 100%; height: 100%; object-fit: cover; transform: scale(2.8); transform-origin: {{ zoomDetalhe }}"></div>
+<div style="overflow: hidden; aspect-ratio: 4 / 5; background: #141212"><img src="{{ foto }}" alt="" style="width: 100%; height: 100%; object-fit: cover; transform: scale(2.6); transform-origin: {{ zoomBarra }}"></div>
+<div style="grid-column: 1 / -1; font-size: 12px; color: #9b9389">Fotos do álbum. Para o site no ar, cada cor pede frente, costas, detalhe do tecido e a peça no cabide.</div>
+</div>
+
+<div style="flex: 1 1 360px; max-width: 520px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400">Treino · TR-01</div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(34px, 3.2vw, 46px); letter-spacing: .08em; text-transform: uppercase; line-height: 1.05">Camiseta Escama</h1>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px">
+<span style="font-size: 20px; font-weight: 400">R$ 169,00</span>
+<span style="font-size: 13px; color: #9b9389">ou 6x de R$ 28,17 sem juros</span>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid #2b2725">
+<div style="font-size: 13px"><span style="color: #9b9389">Cor:</span> {{ corNome }}</div>
+<div role="group" aria-label="Escolha a cor" style="display: flex; gap: 6px">
+<sc-for list="{{ cores }}" as="c" hint-placeholder-count="4">
+<button onClick="{{ c.escolher }}" aria-label="{{ c.nome }}" aria-pressed="{{ c.ativa }}" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid {{ c.anel }}; border-radius: 50%"><span style="width: 30px; height: 30px; border-radius: 50%; background: {{ c.hex }}; border: 1px solid #6b655e"></span></button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 13px">
+<div><span style="color: #9b9389">Tamanho:</span> {{ tamNome }}</div>
+<a href="#" style="text-decoration: underline; padding: 8px 0">Guia de medidas</a>
+</div>
+<div role="group" aria-label="Escolha o tamanho" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ tamanhos }}" as="t" hint-placeholder-count="4">
+<button onClick="{{ t.escolher }}" aria-pressed="{{ t.ativo }}" style="min-height: 48px; background: {{ t.fundo }}; color: {{ t.texto }}; border: 1px solid {{ t.borda }}; font-size: 14px; letter-spacing: .08em; font-weight: 400">{{ t.nome }}</button>
+</sc-for>
+</div>
+<div style="font-size: 13px; color: #c9c2b5; background: #141212; border: 1px solid #2b2725; padding: 10px 14px">Modelagem justa. Prefere mais solta? Escolha um tamanho acima.</div>
+</div>
+
+<button onClick="{{ adicionar }}" style="min-height: 56px; background: {{ ctaFundo }}; color: {{ ctaTexto }}; border: 1px solid {{ ctaBorda }}; font-size: 13px; letter-spacing: .24em; text-transform: uppercase; font-weight: 500">{{ cta }}</button>
+
+<div style="font-size: 13px; color: #9b9389">Modelo veste M e mede 1,82 m.</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #141212; border: 1px solid #2b2725">
+<label for="cep" style="font-size: 13px">Calcular frete e prazo</label>
+<div style="display: flex; gap: 8px">
+<input id="cep" inputmode="numeric" placeholder="Seu CEP" style="flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 14px; background: #0b0a0a; border: 1px solid #6b655e; color: #e8e1d3; font: inherit">
+<button type="button" style="min-height: 44px; padding: 0 20px; background: none; border: 1px solid #e8e1d3; color: #e8e1d3; font-size: 12px; letter-spacing: .2em; text-transform: uppercase">Calcular</button>
+</div>
+</div>
+
+<div style="border-top: 1px solid #2b2725">
+<sc-for list="{{ secoes }}" as="s" hint-placeholder-count="3">
+<div style="border-bottom: 1px solid #2b2725">
+<button onClick="{{ s.alternar }}" aria-expanded="{{ s.aberta }}" style="width: 100%; min-height: 56px; display: flex; align-items: center; justify-content: space-between; background: none; border: 0; color: #e8e1d3; font-size: 14px; letter-spacing: .06em; font-weight: 400; text-align: left; padding: 0"><span>{{ s.titulo }}</span><span aria-hidden="true" style="font-size: 20px; font-weight: 300">{{ s.sinal }}</span></button>
+<sc-if value="{{ s.aberta }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 0 0 20px; color: #c9c2b5; max-width: 52ch">{{ s.texto }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+
+<section style="padding-top: 104px">
+<h2 style="margin: 0 0 28px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(28px, 2.6vw, 38px); letter-spacing: .12em; text-transform: uppercase">Complete o look</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(150px, 22%), 1fr)); gap: 32px 16px">
+<sc-for list="{{ look }}" as="p" hint-placeholder-count="4">
+<a class="tile" href="Produto.dc.html" style="display: flex; flex-direction: column; gap: 12px">
+<div style="overflow: hidden; aspect-ratio: 4 / 5; background: #141212"><img src="{{ p.img }}" alt="" loading="lazy" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="font-size: 15px; font-weight: 400; color: #e8e1d3">{{ p.nome }}</div>
+<div style="font-size: 13px; color: #9b9389">{{ p.cor }}</div>
+<div style="font-size: 14px; color: #e8e1d3; margin-top: 4px">{{ p.preco }}</div>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+</main>
+
+<footer style="padding: 72px clamp(20px, 3.4vw, 48px) 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 40px 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; letter-spacing: .42em; text-transform: uppercase">Dark Silk</div>
+<div style="color: #9b9389; font-size: 13px; max-width: 26ch">Street, treino e Vice Royal. Roupa em tom escuro.</div>
+</div>
+<nav aria-label="Loja" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400; margin-bottom: 8px">Loja</div>
+<a href="Colecao.dc.html" style="padding: 6px 0">Street</a>
+<a href="Colecao.dc.html" style="padding: 6px 0">Treino</a>
+<a href="Colecao.dc.html" style="padding: 6px 0">Vice Royal</a>
+<a href="Colecao.dc.html" style="padding: 6px 0">Novidades</a>
+</nav>
+<nav aria-label="Ajuda" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400; margin-bottom: 8px">Ajuda</div>
+<a href="#" style="padding: 6px 0">Guia de medidas</a>
+<a href="#" style="padding: 6px 0">Entregas e prazos</a>
+<a href="#" style="padding: 6px 0">Trocas e devoluções</a>
+<a href="#" style="padding: 6px 0">Acompanhar pedido</a>
+<a href="#" style="padding: 6px 0">Fale com a gente</a>
+</nav>
+<nav aria-label="A marca" style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<div style="font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #9b9389; font-weight: 400; margin-bottom: 8px">A marca</div>
+<a href="#" style="padding: 6px 0">Sobre a Dark Silk</a>
+<a href="#" style="padding: 6px 0">Vice Royal</a>
+<a href="#" style="padding: 6px 0">Instagram</a>
+<a href="#" style="padding: 6px 0">TikTok</a>
+</nav>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 56px; padding-top: 24px; border-top: 1px solid #2b2725; font-size: 12px; color: #9b9389">
+<div>© 2026 Dark Silk · CNPJ 00.000.000/0001-00 · Rua Exemplo, 100, São Paulo, SP</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="#" style="color: #9b9389">Privacidade</a><a href="#" style="color: #9b9389">Termos de uso</a><span>Pix · Cartão de crédito</span></div>
+</div>
+</footer>
+
+<sc-if value="{{ sacolaAberta }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 20; display: flex; justify-content: flex-end; background: rgba(11,10,10,.66)">
+<button onClick="{{ fechar }}" aria-label="Fechar a sacola" style="flex: 1 1 auto; background: none; border: 0; cursor: default"></button>
+<aside aria-label="Sua sacola" style="width: min(440px, 100%); height: 100%; overflow-y: auto; background: #141212; border-left: 1px solid #2b2725; display: flex; flex-direction: column">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border-bottom: 1px solid #2b2725">
+<div style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; letter-spacing: .14em; text-transform: uppercase">Sua sacola (1)</div>
+<button onClick="{{ fechar }}" aria-label="Fechar" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3; font-size: 26px; font-weight: 300">×</button>
+</div>
+<div style="padding: 14px 24px; font-size: 13px; color: #c9c2b5; border-bottom: 1px solid #2b2725">Faltam R$ 230,00 para o frete grátis.</div>
+<div style="display: flex; gap: 16px; padding: 24px">
+<div style="flex: 0 0 96px; overflow: hidden; aspect-ratio: 4 / 5; background: #0b0a0a"><img src="{{ foto }}" alt="" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.9); transform-origin: {{ zoom }}"></div>
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 15px; font-weight: 400">Camiseta Escama</div>
+<div style="font-size: 13px; color: #9b9389">{{ corNome }} · {{ tamNome }}</div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 12px">
+<div style="display: flex; align-items: center; border: 1px solid #6b655e">
+<button aria-label="Diminuir quantidade" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3; font-size: 18px">−</button>
+<span style="min-width: 24px; text-align: center; font-size: 14px">1</span>
+<button aria-label="Aumentar quantidade" style="width: 44px; height: 44px; background: none; border: 0; color: #e8e1d3; font-size: 18px">+</button>
+</div>
+<div style="font-size: 14px">R$ 169,00</div>
+</div>
+</div>
+</div>
+<div style="margin-top: auto; padding: 24px; border-top: 1px solid #2b2725; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; font-size: 15px; font-weight: 400"><span>Subtotal</span><span>R$ 169,00</span></div>
+<div style="font-size: 12px; color: #9b9389">Frete e desconto do Pix calculados na finalização.</div>
+<button type="button" style="min-height: 56px; background: #e8e1d3; color: #0b0a0a; border: 0; font-size: 13px; letter-spacing: .24em; text-transform: uppercase; font-weight: 500">Finalizar compra</button>
+<button onClick="{{ fechar }}" style="min-height: 44px; background: none; border: 0; color: #e8e1d3; font-size: 13px; text-decoration: underline">Continuar comprando</button>
+</div>
+</aside>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  state = { cor: 'cereja', tam: '', secao: 'detalhes', sacola: false };
+  renderVals() {
+    const st = this.state || {};
+    const cor = st.cor || 'cereja';
+    const tam = st.tam || '';
+    const B = (id) => '/_blob/' + id;
+    const F1 = B('ed477b772d60f63f2df1f2c4bd07a2d3');
+    const F2 = B('301e1235c51bf673c04987706451a46c');
+    const cores = {
+      cereja: { nome: 'Cereja-preta', hex: '#4a1420', foto: F1, zoom: '24% 24%', det: '45% 36%', barra: '53% 100%' },
+      oliva: { nome: 'Oliva', hex: '#3d4230', foto: F1, zoom: '88% 34%', det: '78% 41%', barra: '89% 79%' },
+      navy: { nome: 'Navy tinta', hex: '#1a2233', foto: F2, zoom: '36% 56%', det: '36% 55%', barra: '60% 84%' },
+      osso: { nome: 'Osso', hex: '#e0d8c8', foto: F2, zoom: '82% 12%', det: '81% 8%', barra: '89% 39%' }
+    };
+    const atual = cores[cor];
+    const textos = {
+      detalhes: 'Camiseta de treino de modelagem justa, em malha com textura de escama. DS no peito e DARK SILK na vertical, ao longo da espinha. Faz conjunto com o short Escama.',
+      cuidados: '88% poliamida, 12% elastano. Lavar à máquina em água fria, não usar alvejante e secar à sombra.',
+      entrega: 'Envio em até 2 dias úteis após o pagamento. Frete grátis acima de R$ 399. Troca em até 30 dias.'
+    };
+    const secao = (id, titulo) => ({
+      titulo: titulo,
+      texto: textos[id],
+      aberta: st.secao === id,
+      sinal: st.secao === id ? '−' : '+',
+      alternar: () => this.setState({ secao: st.secao === id ? '' : id })
+    });
+    return {
+      foto: atual.foto,
+      fotoAlt: 'Camiseta Escama na cor ' + atual.nome,
+      zoom: atual.zoom,
+      zoomDetalhe: atual.det,
+      zoomBarra: atual.barra,
+      corNome: atual.nome,
+      tamNome: tam || 'escolha abaixo',
+      cores: Object.keys(cores).map((id) => ({
+        nome: cores[id].nome,
+        hex: cores[id].hex,
+        ativa: cor === id,
+        anel: cor === id ? '#e8e1d3' : 'transparent',
+        escolher: () => this.setState({ cor: id })
+      })),
+      tamanhos: ['P', 'M', 'G', 'GG'].map((t) => ({
+        nome: t,
+        ativo: tam === t,
+        fundo: tam === t ? '#e8e1d3' : 'transparent',
+        texto: tam === t ? '#0b0a0a' : '#e8e1d3',
+        borda: tam === t ? '#e8e1d3' : '#6b655e',
+        escolher: () => this.setState({ tam: t })
+      })),
+      cta: tam ? 'Adicionar à sacola' : 'Selecione o tamanho',
+      ctaFundo: tam ? '#e8e1d3' : 'transparent',
+      ctaTexto: tam ? '#0b0a0a' : '#e8e1d3',
+      ctaBorda: tam ? '#e8e1d3' : '#6b655e',
+      adicionar: () => { if (tam) this.setState({ sacola: true }); },
+      sacolaAberta: !!st.sacola,
+      fechar: () => this.setState({ sacola: false }),
+      secoes: [secao('detalhes', 'Detalhes da peça'), secao('cuidados', 'Composição e cuidados'), secao('entrega', 'Entrega e trocas')],
+      look: [
+        { nome: 'Regata Escama', preco: 'R$ 149,00', cor: 'Cereja-preta', img: B('6bc6202fcb0a3eb015a324402feba142') },
+        { nome: 'Manga Longa Compressão', preco: 'R$ 199,00', cor: 'Preta', img: B('986f7947ee9d4282b61b45fd389225cc') },
+        { nome: 'Quarter Zip Tech', preco: 'R$ 249,00', cor: 'Preto', img: B('13fe8b73e950a862c929ab6ec81b9fc4') },
+        { nome: 'Agasalho Performance', preco: 'R$ 459,00', cor: 'Cereja-preta', img: B('995e975bf48af5a6dafe37363d97e236') }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
